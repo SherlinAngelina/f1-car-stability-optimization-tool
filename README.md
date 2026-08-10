@@ -118,6 +118,14 @@ f1-car-stability-optimization-tool/
 │       ├── tab_telemetry_analysis.py
 │       └── widgets.py
 │
+├── screenshots/
+│   ├── 01-race-selection.png
+│   ├── 02-telemetry-analysis.png
+│   ├── 03-engineering-dashboard.png
+│   ├── 04-rear-tyre-diagnosis.png
+│   ├── 05-hamilton-diagnosis.png
+│   └── 06-driver-comparison.png
+│
 ├── main.py
 ├── requirements.txt
 ├── test_driver_portraits.py
@@ -202,6 +210,31 @@ Vehicle hologram visualization
 
 The application is designed to present complex telemetry information in a way that can be understood by both technical and non-technical users.
 
+Application Screenshots
+Race Selection
+
+The race selection interface allows users to select the Formula 1 season, race, and session for telemetry analysis.
+
+Telemetry Analysis
+
+The telemetry analysis interface presents vehicle performance data and telemetry-derived indicators for engineering analysis.
+
+CHARLOTTE Engineering Dashboard
+
+The engineering dashboard provides a consolidated view of vehicle stability, telemetry indicators, and engineering analysis results.
+
+Rear Tyre Diagnosis
+
+The diagnostic interface presents engineering-oriented analysis of rear tyre and vehicle stability behavior.
+
+Hamilton Brake System Diagnosis
+
+The diagnostic interface demonstrates driver-specific engineering analysis using telemetry-derived indicators.
+
+Driver Comparison
+
+The driver comparison interface allows telemetry and performance characteristics to be compared between drivers.
+
 Installation
 
 Clone the repository:
@@ -235,8 +268,7 @@ Requirements
 
 The project requires Python and the packages specified in requirements.txt.
 
-Main dependencies include:
-
+Main Dependencies
 PyQt6
 FastF1
 Pandas
@@ -257,7 +289,7 @@ Repository:
 
 https://github.com/SherlinAngelina/f1-car-stability-optimization-tool
 
-The repository contains the source code, application assets, styling, configuration, and documentation required to run the project.
+The repository contains the source code, application assets, styling, configuration, screenshots, and documentation required to run and understand the project.
 
 Generated files, Python cache files, virtual environments, FastF1 cache data, IDE configuration files, and temporary debug logs are excluded using .gitignore.
 
@@ -278,6 +310,7 @@ Engineering recommendations
 Vehicle hologram visualization
 Driver portrait assets
 Motorsport-inspired interface
+Application screenshots and documentation
 Future Improvements
 
 Potential future improvements include:
